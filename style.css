@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding:0;
+}
+ 
+.farol{
+    width: 120px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    align-items: center;
+    justify-content: space-around;
+ 
+}
+.luz{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: darkgray;
+}
